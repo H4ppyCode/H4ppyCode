@@ -12,7 +12,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
 
 <div align="center">
   <div style="display: flex; align-items: flex-start;">
@@ -22,3 +22,4 @@ Here are some ideas to get you started:
       </p>
   </div>
 </div>
+-->
