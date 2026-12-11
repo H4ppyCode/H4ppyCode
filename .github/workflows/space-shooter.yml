@@ -1,0 +1,23 @@
+name: Space Shooter
+
+on:
+  schedule:
+    - cron: "41 3 * * *" # tous les jours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-game:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2 # nécessaire pour que l'action amende son commit au lieu d'en empiler un par jour
+
+      - uses: czl9707/gh-space-shooter@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          output-path: game.gif
+          strategy: random
