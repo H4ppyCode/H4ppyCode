@@ -1,4 +1,4 @@
-<h1 align="center">Salut, moi c'est Pacôme 👋</h1>
+<h1 align="center">Hey ! 👋</h1>
 
 ## 🛠️ Stack
 
@@ -23,11 +23,10 @@
   <img src="https://skillicons.dev/icons?i=nestjs,express&theme=light" alt="NestJS, Express" />
 </picture>
 
-## 🚀 Mes contributions, version arcade
-
-<p align="center">
-  <img src="./game.gif" alt="Space shooter généré à partir de mes contributions" />
-</p>
+## 🚀 
+ //--<p align="center">
+  //<img src="./game.gif" alt="Space shooter généré à partir de mes contributions" />
+//</p>-->
 
 <p align="center">
   <picture>
