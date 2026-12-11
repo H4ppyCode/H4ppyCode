@@ -24,9 +24,6 @@
 </picture>
 
 ## 🚀 
- //--<p align="center">
-  //<img src="./game.gif" alt="Space shooter généré à partir de mes contributions" />
-//</p>-->
 
 <p align="center">
   <picture>
